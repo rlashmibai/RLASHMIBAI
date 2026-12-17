@@ -92,9 +92,9 @@ Free abacus practice that builds quick mental math. Built for kids, always free.
 
 An all-in-one toddler parenting app, built as part of the iStartup Junior competition (April 2026 – September 2026).
 
-👉 **[Open Tricky Toddlers](https://trickytoddlers.vercel.app)**
+👉 [**Open Tricky Toddlers**](https://trickytoddlers.vercel.app/)
 
-**15 integrated tools:**
+## 🧩 15 Integrated Tools
 
 - AI Assistant
 - NutriBand™ Monitor
@@ -112,6 +112,21 @@ An all-in-one toddler parenting app, built as part of the iStartup Junior compet
 - Community Help
 - Baby Store
 
+## 🛠️ Technology Stack & Google Ecosystem
+
+Tricky Toddlers brings together multiple Google technologies to deliver an integrated, AI-powered and multilingual parenting experience.
+
+| Technology | Purpose |
+|---|---|
+| **Google AI Studio** | AI-assisted application development and prototyping |
+| **Google Gemini AI** | Image and text analysis, food scanning, milestone analysis, recipe generation and translation, routine generation, doctor chat, audio transcription, text-to-speech and community moderation |
+| **Google Firebase – Firestore** | Cloud database and application data management |
+| **Google Firebase – Authentication** | User authentication and account management |
+| **Google Firebase – Storage** | Cloud-based file and media storage |
+| **Google Translate** | Multilingual support across 12 languages |
+| **YouTube** | Embedded educational videos and toddler video library |
+| **Google Cloud Run** | Development preview hosting and external FoodLens integration |
+| **Vercel** | Application deployment and hosting |
 <br>
 
 ---
