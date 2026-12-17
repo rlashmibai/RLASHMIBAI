@@ -1,169 +1,141 @@
 # Hi, I'm Lashmi Bai Ravindrapandian 👋
 
+## 👤 About Me
+
 Strategic PMO and Digital Transformation Leader with 14+ years of experience helping organizations deliver large transformation programs. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
 
 I'm passionate about building future-ready organizations where People, Process, Technology, and AI work together to accelerate innovation and transformation.
 
-<br>
+---
 
-# What I've built using Claude Code
+## 💻 My Projects – Built with Claude Code
 
-## 📘 LR PL-900 Practice Test
+### 📘 LR PL-900 Practice Test
 
 600 free practice questions for the Microsoft PL-900 (Power Platform Fundamentals) exam, aligned to the July 24, 2026 study guide.
 
-👉 **[Open the PL-900 Practice Test](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)**
+👉 [**Open the PL-900 Practice Test**](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)
 
-<br>
-
-## 📊 LR PL-300 Practice Test
+### 📊 LR PL-300 Practice Test
 
 600 free practice questions for the Microsoft PL-300 (Power BI Data Analyst) exam, aligned to the April 20, 2026 study guide.
 
-👉 **[Open the PL-300 Practice Test](https://rlashmibai.github.io/LR-PL-300-Practice-Test/)**
+👉 [**Open the PL-300 Practice Test**](https://rlashmibai.github.io/LR-PL-300-Practice-Test/)
 
-<br>
+#### Key Features – Both Practice Tests
 
-## ✅ What you get in both practice tests
-
-### Practice Tests & Learning Modes
-
-- 600 practice questions in each, organised into 12 tests of 50 questions
-- Timed mode to simulate real exam conditions
-- Practice mode with instant feedback and explanations
-- Topic-based practice covering the major exam topics
-
-### 100% Free, Always
-
-- No sign-up needed: no username, password or email address required
-- No ads, subscriptions or hidden costs
-- Installable app, no bookmark needed: create a shortcut on your desktop or phone home screen (on iPhone, tap Share, then Add to Home Screen)
-
-### Diverse Question Formats
-
-- Single-choice and multiple-select questions
-- True or false
-- Fill-in-the-blank
-- Scenario-based questions
-- Matching and ordering exercises
-
-### Rich Learning Resources
-
-- Detailed explanations for every question, breaking down each option
-- Comparison tables, conceptual diagrams and product screenshots
-- Practical exam tips and study guide update notes
-- Curated Microsoft Learn references and recommended YouTube videos
-
-### Performance Analysis
-
-- Overall test scores and a breakdown by topic
-- Detailed post-test answer review
-- Saved practice history to track progress and find weak areas
-
-### Accessibility & User Experience
-
-- Works on mobile, tablet and desktop
-- Practice history stays in your own browser, with an option to clear it any time
-- Built-in option to report a question issue
-
-<br>
+| Category | Features |
+|---|---|
+| **Practice & Learning** | 600 questions each, organised into 12 tests of 50 questions, timed exams, instant feedback and topic-based practice |
+| **Question Formats** | Single-choice, multiple-select, true or false, fill-in-the-blank, scenario-based questions, matching and ordering |
+| **Learning Resources** | Detailed explanations, comparison tables, conceptual diagrams, product screenshots, exam tips, study guide updates, Microsoft Learn references and YouTube videos |
+| **Performance Analysis** | Overall test scores, topic-wise performance, detailed answer review and saved practice history |
+| **Accessibility & UX** | Mobile, tablet and desktop support, installable app shortcuts and built-in question issue reporting |
+| **Privacy** | Practice history stored locally in the browser, with an option to clear it anytime |
+| **Free Access** | No registration, advertisements, subscriptions or hidden costs |
 
 ---
 
-## 🧮 Abacus Test Portal
+### 🧮 Abacus Test Portal
 
-Free abacus practice that builds quick mental math. Built for kids, always free.
-
-Developed using Claude Code, the portal helps children improve their mental arithmetic speed and accuracy through regular practice.
+A free abacus practice portal designed to help children improve their mental arithmetic speed and accuracy through regular practice.
 
 👉 [**Open the Abacus Test Portal**](https://abacus-test-portal-lr.netlify.app/)
 
-## 🧩 Key Features
+#### Key Features
 
-- Custom-length tests – 25, 50, or 100 questions, from short warm-ups to full-length exams
-- Practice mode (untimed) and Exam mode (timed)
-- Covers all four operations – addition, subtraction, multiplication and division
-- Instant answer review and performance feedback
-- Progress tracking and performance charts
-- Badges and certificates for milestones
-- Guest access without registration
-- Registered accounts to save progress
-- Admin dashboard for usage and performance monitoring
-
-## 🤖 AI-Assisted Development
-
-The Abacus Test Portal is an AI-assisted product developed using Claude Code.
-
-AI was used during application development, debugging, testing and deployment. The application itself does not use AI models or AI APIs during runtime.
-
-Question generation, mathematical calculations, answer validation and scoring are handled through conventional programming logic.
-
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
+| Category | Features |
 |---|---|
-| **Anthropic Claude Code** | AI-assisted development, debugging and testing |
-| **Anthropic Claude Models** | AI assistance throughout the development lifecycle |
-| **React 19** | Interactive user interface |
-| **Next.js 16** | Full-stack application framework, server-side functionality and API routes |
-| **TypeScript** | Type-safe application development |
-| **Tailwind CSS 4** | Responsive user interface and styling |
-| **Neon PostgreSQL** | Serverless cloud database |
-| **JSON** | Local data storage during development |
-| **FormSubmit** | Contact form integration |
-| **Git** | Source code version control |
-| **GitHub** | Source code repository |
-| **Netlify** | Application deployment, serverless hosting and operational logs |
+| **Customised Practice** | Tests with 25, 50 or 100 questions across addition, subtraction, multiplication and division |
+| **Learning Modes** | Untimed practice mode and timed exam mode |
+| **Performance Analysis** | Instant answer review, progress tracking and performance charts |
+| **Gamification** | Badges and certificates for milestones |
+| **User Access** | Guest access without registration and registered accounts to save progress |
+| **Administration** | Admin dashboard for usage and performance monitoring |
 
-<br>
+#### Technology Stack
+
+| Category | Technology |
+|---|---|
+| **Product Type** | AI-assisted product; no runtime AI dependency |
+| **Development** | Anthropic Claude Code |
+| **Frontend** | React 19, Next.js 16, TypeScript, Tailwind CSS 4 |
+| **Backend** | Next.js server-side functionality and API routes |
+| **Database** | Neon serverless PostgreSQL, local JSON for development |
+| **Integration** | FormSubmit |
+| **Deployment & DevOps** | Netlify, Git, GitHub |
+| **Quality Assurance** | 26 automated tests, linting, type checks and mathematical validation |
+| **Privacy & Security** | Password hashing, signed cookies, security headers, privacy and cookie policies, disclaimer and self-service account deletion |
 
 ---
 
-# What my son built using Google AI Studio
+## 🚀 My Son's Projects
 
-## 🍼 Tricky Toddlers
+### 🍼 Tricky Toddlers
 
-An all-in-one toddler parenting app, built as part of the iStartup Junior competition (April 2026 – September 2026).
+An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – September 2026).
 
 👉 [**Open Tricky Toddlers**](https://trickytoddlers.vercel.app/)
 
-## 🧩 15 Integrated Tools
+#### 15 Integrated Tools
 
-- AI Assistant
-- NutriBand™ Monitor
-- Food Lens Pro
-- Milestone Tracker
-- Routine Checker
-- Solid Food Guide
-- Pediatric Consults
-- Live Sessions
-- Doctor Chat
-- Growth Reports
-- Toddler Academy
-- Toddler TV
-- Parent Connect
-- Community Help
-- Baby Store
-
-## 🛠️ Technology Stack & Google Ecosystem
-
-Tricky Toddlers brings together multiple Google technologies to deliver an integrated, AI-powered and multilingual parenting experience.
-
-| Technology | Purpose |
+| Category | Tools |
 |---|---|
-| **Google AI Studio** | AI-assisted application development and prototyping |
-| **Google Gemini AI** | Image and text analysis, food scanning, milestone analysis, recipe generation and translation, routine generation, doctor chat, audio transcription, text-to-speech and community moderation |
-| **Google Firebase – Firestore** | Cloud database and application data management |
-| **Google Firebase – Authentication** | User authentication and account management |
-| **Google Firebase – Storage** | Cloud-based file and media storage |
-| **Google Translate** | Multilingual support across 12 languages |
-| **YouTube** | Embedded educational videos and toddler video library |
-| **Google Cloud Run** | Development preview hosting and external FoodLens integration |
-| **Vercel** | Application deployment and hosting |
-<br>
+| **AI Assistance** | AI Assistant |
+| **Food & Nutrition** | NutriBand™ Monitor, Food Lens Pro, Solid Food Guide |
+| **Growth & Development** | Milestone Tracker, Routine Checker, Growth Reports |
+| **Healthcare** | Pediatric Consults, Live Sessions, Doctor Chat |
+| **Learning & Entertainment** | Toddler Academy, Toddler TV |
+| **Community & Shopping** | Parent Connect, Community Help, Baby Store |
+
+#### Technology Stack
+
+| Category | Technology |
+|---|---|
+| **Product Type** | AI-powered product |
+| **Development** | Google AI Studio |
+| **AI & Multimodal Capabilities** | Google Gemini AI – image and text analysis, food scanning, milestone analysis, recipe generation and translation, routine generation, doctor chat, audio transcription, text-to-speech and community moderation |
+| **Database** | Google Firebase Firestore |
+| **Authentication & Storage** | Firebase Authentication, Firebase Storage |
+| **Multilingual Support** | Google Translate – 12 languages |
+| **Media Integration** | YouTube |
+| **Cloud Services** | Google Cloud Run |
+| **Deployment** | Vercel |
 
 ---
 
-## Let's connect
+### 🧠 Interactive AI Quiz
 
-[LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian) · [lrvirtualclassroom.co.in](https://lrvirtualclassroom.co.in/)
+A gamified, 10-question AI awareness quiz built by my Grade 7 son for his school Educarnival to engage visitors and promote Tricky Toddlers through interactive learning.
+
+👉 [**Open the AI Quiz**](https://tinyurl.com/quickaiquiz)
+
+#### Key Features
+
+| Category | Features |
+|---|---|
+| **Interactive Challenges** | 3×3 visual CAPTCHA, connect-the-pairs and sequence-order puzzles |
+| **Learning Experience** | Contextual hints, instant answer explanations and progress tracking |
+| **Gamification** | Six achievement levels from AI Explorer to AI Champion, instant scores, badges, confetti, music and sound effects |
+| **Leaderboard** | Real-time All-Time Top 10 Hall of Fame |
+| **Accessibility & UX** | Responsive cross-device design, keyboard navigation, audio mute and kiosk fullscreen mode |
+| **App Experience** | Installable Progressive Web App (PWA), smart install/open buttons and offline play support |
+| **Engagement & Conversion** | Built-in project rating reminder and one-click result sharing via LinkedIn and WhatsApp |
+
+#### Technology Stack
+
+| Category | Technology |
+|---|---|
+| **Frontend** | Next.js 16, React 19, TypeScript |
+| **Styling & Animation** | Tailwind CSS 4, Motion |
+| **Icons** | Lucide React |
+| **Typography** | Google Fonts – Bricolage Grotesque, Plus Jakarta Sans |
+| **Backend & Database** | Firebase with real-time leaderboard synchronisation |
+| **Development Environment** | Node.js, Bun |
+| **App Architecture** | Progressive Web App (PWA) |
+
+---
+
+## 🤝 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian) · [Website](https://lrvirtualclassroom.co.in/)
