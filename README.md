@@ -34,7 +34,46 @@ I'm passionate about building future-ready organizations where People, Process, 
 | **Privacy** | Practice history stored locally in the browser, with an option to clear it anytime |
 | **Free Access** | No registration, advertisements, subscriptions or hidden costs |
 
----
+#### How I Used Claude Code
+
+| Feature | How I Used It |
+|---|---|
+| **Claude Code** | To convert my study notes into an interactive practice test application. |
+| **Commands** | To start, resume and continue conversations without explaining everything again. |
+| **Context Window** | To check how much information Claude was carrying in a conversation and provide only what was needed for the task. |
+| **Compact** | To shorten long conversations while retaining important decisions, pending tasks and unresolved issues. |
+| **CLAUDE.md** | To maintain common project instructions, coding standards, question formats and rules that Claude should follow across sessions. |
+| **Instruction Files** | To maintain separate instructions for reviewing questions, checking answers, formatting explanations and validating references. |
+| **Skills** | To avoid repeating the same instructions every time Claude formats questions, reviews explanations or prepares review reports. |
+| **MCP – Notion** | To access my study notes, learning materials and PL-900 learning path maintained in Notion. |
+| **MCP – GitHub** | To work with the application repository, review code and track changes. |
+| **MCP – Vercel** | To explore deployment and troubleshoot application issues. |
+| **Subagents / Helper Agents** | To explore assigning different tasks to different agents, such as reviewing questions, checking answers, formatting content and testing the application. |
+| **Agent Orchestration** | To explore how one agent can propose corrections, another can verify them and a third can review the findings. |
+| **Plan Mode** | To understand what Claude plans to change, which files will be affected and how it will test the changes before starting development. |
+| **Independent Plan Review** | To explore having another agent review the proposed plan before development begins. |
+| **Model Selection** | To choose a suitable AI model based on whether the task is simple formatting or a detailed technical review. |
+| **Thinking Effort** | To adjust how much reasoning is needed based on the complexity of the task. |
+| **Usage Monitoring** | To keep track of usage limits and avoid consuming them unnecessarily. |
+| **Checkpoints & Rewind** | To explore going back to an earlier checkpoint when something goes wrong. |
+
+#### Other AI Development Practices
+
+| Practice | How I Applied or Explored It |
+|---|---|
+| **Knowledge Grounding** | Checking questions and answers against my study notes and official Microsoft documentation rather than relying only on Claude's knowledge. |
+| **RAG** | Exploring how Claude can retrieve relevant learning materials through Notion MCP without building a separate RAG system. |
+| **Token Management** | Breaking 600 questions into smaller batches instead of asking Claude to review everything at once. |
+| **Guardrails** | Giving Claude clear instructions on what it can change, what it should not change and when it needs my approval. |
+| **Quality Gates** | Exploring reviews at different stages of planning, development, testing and deployment. |
+| **Content Validation** | Checking incorrect questions, wrong answers, misleading explanations, outdated terminology, duplicate questions and syllabus changes. |
+| **Review Tracking** | Keeping track of question IDs, identified issues, proposed corrections, supporting references and review status. |
+| **Human-in-the-Loop** | Reviewing AI-suggested corrections before accepting significant changes. |
+| **Regression Testing** | Checking that changes to questions or application features do not break something that was already working. |
+| **Version Control** | Using GitHub to track changes, compare versions and restore earlier versions if required. |
+| **Privacy** | Avoiding unnecessary user data collection and keeping practice history in the user's own browser. |
+| **Deployment** | Publishing the practice test application through GitHub Pages. |
+
 
 ### 🧮 Abacus Test Portal
 
