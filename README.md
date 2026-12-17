@@ -74,13 +74,46 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 Free abacus practice that builds quick mental math. Built for kids, always free.
 
-👉 **[Open the Abacus Test Portal](https://abacus-test-portal-lr.netlify.app/)**
+Developed using Claude Code, the portal helps children improve their mental arithmetic speed and accuracy through regular practice.
 
-- Custom-length tests - 25, 50, or 100 questions, short warm-ups to full-length exams
-- Practice mode (untimed, to learn) or Exam mode (timed, to test yourself for real)
-- Covers all 4 operations - addition, subtraction, multiplication, and division
-- Instant answer review, progress charts, and badges/certificates for milestones
-- No sign-up needed - jump in as a guest, or register to save your progress
+👉 [**Open the Abacus Test Portal**](https://abacus-test-portal-lr.netlify.app/)
+
+## 🧩 Key Features
+
+- Custom-length tests – 25, 50, or 100 questions, from short warm-ups to full-length exams
+- Practice mode (untimed) and Exam mode (timed)
+- Covers all four operations – addition, subtraction, multiplication and division
+- Instant answer review and performance feedback
+- Progress tracking and performance charts
+- Badges and certificates for milestones
+- Guest access without registration
+- Registered accounts to save progress
+- Admin dashboard for usage and performance monitoring
+
+## 🤖 AI-Assisted Development
+
+The Abacus Test Portal is an AI-assisted product developed using Claude Code.
+
+AI was used during application development, debugging, testing and deployment. The application itself does not use AI models or AI APIs during runtime.
+
+Question generation, mathematical calculations, answer validation and scoring are handled through conventional programming logic.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| **Anthropic Claude Code** | AI-assisted development, debugging and testing |
+| **Anthropic Claude Models** | AI assistance throughout the development lifecycle |
+| **React 19** | Interactive user interface |
+| **Next.js 16** | Full-stack application framework, server-side functionality and API routes |
+| **TypeScript** | Type-safe application development |
+| **Tailwind CSS 4** | Responsive user interface and styling |
+| **Neon PostgreSQL** | Serverless cloud database |
+| **JSON** | Local data storage during development |
+| **FormSubmit** | Contact form integration |
+| **Git** | Source code version control |
+| **GitHub** | Source code repository |
+| **Netlify** | Application deployment, serverless hosting and operational logs |
 
 <br>
 
