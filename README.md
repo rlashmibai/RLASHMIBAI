@@ -73,7 +73,7 @@ A free abacus practice portal designed to help children improve their mental ari
 
 ### 🍼 Tricky Toddlers
 
-An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – September 2026).
+An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – October 2026).
 
 👉 [**Open Tricky Toddlers**](https://trickytoddlers.vercel.app/)
 
