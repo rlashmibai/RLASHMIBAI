@@ -108,7 +108,7 @@ A free abacus practice portal designed to help children improve their mental ari
 
 ---
 
-## 🚀 My Son's Projects
+## 🚀 My Son's Projects – Built with Google AI Studio
 
 ### 🍼 Tricky Toddlers
 
