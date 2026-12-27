@@ -4,12 +4,7 @@
 
 *Your reliable delivery partner*
 
-<img src="assets/pillar-1.svg" width="250" alt="PMO Set-up &amp; Scaling">
-<img src="assets/pillar-2.svg" width="250" alt="GenAI Product Management">
-<img src="assets/pillar-3.svg" width="250" alt="PMO Automation Assets">
-<img src="assets/pillar-4.svg" width="250" alt="Delivery Partner">
-<img src="assets/pillar-5.svg" width="250" alt="Change &amp; Adoption">
-<img src="assets/pillar-6.svg" width="250" alt="People Leadership">
+<p align="center"><img src="assets/pillar-1.svg" width="250" alt="PMO Set-up &amp; Scaling"> <img src="assets/pillar-2.svg" width="250" alt="GenAI Product Management"> <img src="assets/pillar-3.svg" width="250" alt="PMO Automation Assets"> <img src="assets/pillar-4.svg" width="250" alt="Delivery Partner"> <img src="assets/pillar-5.svg" width="250" alt="Change &amp; Adoption"> <img src="assets/pillar-6.svg" width="250" alt="People Leadership"></p>
 
 </div>
 
@@ -23,27 +18,13 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 📈 Impact at a Glance
 
-<img src="assets/impact-1.svg" width="200" alt="14+ years in Strategic PMO, Digital Transformation &amp; Process Excellence">
-<img src="assets/impact-2.svg" width="200" alt="$6M in PMO services contracts I helped secure">
-<img src="assets/impact-3.svg" width="200" alt="80% less manual effort through PMO automation">
-<img src="assets/impact-4.svg" width="200" alt="4 GCC organisations where I built or scaled PMOs">
-<img src="assets/impact-5.svg" width="200" alt="85% adoption in 3 months">
-<img src="assets/impact-6.svg" width="200" alt="12 → 50+ PMO Centre of Excellence growth">
-<img src="assets/impact-7.svg" width="200" alt="30% increased SLA performance">
-<img src="assets/impact-8.svg" width="200" alt="$750K in cost overruns prevented">
+<p align="center"><img src="assets/impact-1.svg" width="200" alt="14+ years in Strategic PMO, Digital Transformation &amp; Process Excellence"> <img src="assets/impact-2.svg" width="200" alt="$6M in PMO services contracts I helped secure"> <img src="assets/impact-3.svg" width="200" alt="80% less manual effort through PMO automation"> <img src="assets/impact-4.svg" width="200" alt="4 GCC organisations where I built or scaled PMOs"> <img src="assets/impact-5.svg" width="200" alt="85% adoption in 3 months"> <img src="assets/impact-6.svg" width="200" alt="12 → 50+ PMO Centre of Excellence growth"> <img src="assets/impact-7.svg" width="200" alt="30% increased SLA performance"> <img src="assets/impact-8.svg" width="200" alt="$750K in cost overruns prevented"></p>
 
 ---
 
 ## 🎓 Certifications
 
-<img src="assets/cert-1.svg" width="100" alt="PMP">
-<img src="assets/cert-2.svg" width="100" alt="PMI-ACP">
-<img src="assets/cert-3.svg" width="100" alt="PMO-CP">
-<img src="assets/cert-4.svg" width="100" alt="PSPO">
-<img src="assets/cert-5.svg" width="100" alt="CSM">
-<img src="assets/cert-6.svg" width="100" alt="SAFe 6 Agilist">
-<img src="assets/cert-7.svg" width="100" alt="PL-900">
-<img src="assets/cert-8.svg" width="100" alt="PL-300">
+<p align="center"><img src="assets/cert-1.svg" width="100" alt="PMP"> <img src="assets/cert-2.svg" width="100" alt="PMI-ACP"> <img src="assets/cert-3.svg" width="100" alt="PMO-CP"> <img src="assets/cert-4.svg" width="100" alt="PSPO"> <img src="assets/cert-5.svg" width="100" alt="CSM"> <img src="assets/cert-6.svg" width="100" alt="SAFe 6 Agilist"> <img src="assets/cert-7.svg" width="100" alt="PL-900"> <img src="assets/cert-8.svg" width="100" alt="PL-300"></p>
 
 ---
 
