@@ -203,7 +203,7 @@ An all-in-one AI-powered toddler parenting app, built using Google AI Studio as 
 
 A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school Educarnival to engage visitors and promote Tricky Toddlers through interactive learning.
 
-👉 [**Open the AI Quiz**](https://tinyurl.com/quickaiquiz)
+👉 [**Open the AI Quiz**](https://ai-quiz-sigma.vercel.app/)
 
 <details>
 <summary><b>Features and how it was built</b> (click to open)</summary>
