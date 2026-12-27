@@ -24,6 +24,10 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 🛠️ Tools & Tech Stack
 
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/tools-phone.svg"><img src="assets/tools.svg" width="818" alt="Tools and tech stack. Product &amp; Portfolio Management: Jira, Smartsheet, MS Project, Clarity PPM, SAP PS, Aha Portal. AI &amp; Agents: ChatGPT, Google Gemini &amp; AI Studio, Microsoft 365 Copilot, Atlassian Rovo, Microsoft Copilot Studio. Workflow &amp; Process Design: Microsoft Power Automate, Microsoft Power Pages, Miro Board, MS Visio. Data Analytics &amp; Reporting: Advanced Microsoft Excel, Power BI, MS PowerPoint, Google Analytics (GA4), Google Search Console. Knowledge Management: Confluence, SharePoint, Notion, Microsoft OneNote, Microsoft Loop, Google Workspace (Sheets, Slides, Docs). Development &amp; Deployment: Claude Code, GitHub &amp; GitHub Pages, Vercel, Netlify, Firebase, WordPress."></picture></p>
+
+<details><summary>Tools as text</summary>
+
 | Area | Tools |
 |---|---|
 | **Product & Portfolio Management** | Jira · Smartsheet · MS Project · Clarity PPM · SAP PS · Aha Portal |
@@ -32,6 +36,8 @@ I'm passionate about building future-ready organizations where People, Process, 
 | **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
 | **Knowledge Management** | Confluence · SharePoint · Notion · Microsoft OneNote · Microsoft Loop · Google Workspace (Sheets, Slides, Docs) |
 | **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress |
+
+</details>
 
 ---
 
