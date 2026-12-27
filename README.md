@@ -26,7 +26,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 | Area | Tools |
 |---|---|
-| 📋 **Product & Portfolio Management** | Jira · Smartsheet · MS Project · Clarity PPM · SAP PS · Aha Portal |
+| 📋 **Product & Program Management** | Jira · Smartsheet · MS Project · Clarity PPM · SAP PS · Aha Portal |
 | 🤖 **AI & Agents** | ChatGPT · Google Gemini & AI Studio · Microsoft 365 Copilot · Atlassian Rovo · Microsoft Copilot Studio |
 | ⚙️ **Workflow & Process Design** | Microsoft Power Automate · Microsoft Power Pages · Miro Board · MS Visio |
 | 📊 **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
