@@ -238,4 +238,4 @@ A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school
 
 ## 🤝 Let’s Connect
 
-[My one-page resume](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/) · [LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian) · [My PMO Blog](https://lrvirtualclassroom.co.in/)
+[LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian)
