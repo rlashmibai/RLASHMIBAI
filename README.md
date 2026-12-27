@@ -4,9 +4,14 @@
 
 *Your reliable delivery partner*
 
-[![One-page resume](https://img.shields.io/badge/View-My%20Resume-cf2222?style=for-the-badge)](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/)
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/lashmibairavindrapandian)
-[![PMO Blog](https://img.shields.io/badge/Read-My%20PMO%20Blog-0d2238?style=for-the-badge)](https://lrvirtualclassroom.co.in/)
+<img src="assets/pillar-1.svg" width="48%" alt="PMO Set-up &amp; Scaling">
+<img src="assets/pillar-2.svg" width="48%" alt="GenAI Product Management">
+
+<img src="assets/pillar-3.svg" width="48%" alt="PMO Automation Assets">
+<img src="assets/pillar-4.svg" width="48%" alt="Delivery Partner">
+
+<img src="assets/pillar-5.svg" width="48%" alt="Change &amp; Adoption">
+<img src="assets/pillar-6.svg" width="48%" alt="People Leadership">
 
 </div>
 
@@ -247,3 +252,7 @@ A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school
 </details>
 
 ---
+
+## 🤝 Let’s Connect
+
+[My one-page resume](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/) · [LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian) · [My PMO Blog](https://lrvirtualclassroom.co.in/)
