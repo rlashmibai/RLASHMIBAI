@@ -26,12 +26,12 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 | Area | Tools |
 |---|---|
-| 📋 **Delivery** | Jira · Smartsheet · MS Project · Clarity PPM |
-| 🤖 **AI & Agents** | ChatGPT · Gemini · Microsoft Copilot · Copilot Studio |
-| ⚙️ **Automation** | Power Automate · Power Pages · Miro · Visio |
-| 📊 **Analytics** | Excel · Power BI · PowerPoint · GA4 |
-| 📚 **Knowledge** | Confluence · SharePoint · Notion · Loop |
-| 💻 **Build** | Claude Code · GitHub · Vercel · Netlify |
+| 📋 **Product & Portfolio Management** | Jira · Smartsheet · MS Project · Clarity PPM · SAP PS · Aha Portal |
+| 🤖 **AI & Agents** | ChatGPT · Google Gemini & AI Studio · Microsoft 365 Copilot · Atlassian Rovo · Microsoft Copilot Studio |
+| ⚙️ **Workflow & Process Design** | Microsoft Power Automate · Microsoft Power Pages · Miro Board · MS Visio |
+| 📊 **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
+| 📚 **Knowledge Management** | Confluence · SharePoint · Notion · Microsoft OneNote · Microsoft Loop · Google Workspace (Sheets, Slides, Docs) |
+| 💻 **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress |
 
 ---
 
