@@ -22,12 +22,6 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-## 🎓 Certifications
-
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/certs-phone.svg"><img src="assets/certs.svg" width="818" alt="Certifications: PMP, PMI-ACP, PMO-CP, PSPO, CSM, SAFe 6 Agilist, Change Management Practitioner, Lean Six Sigma Green Belt, PL-900, PL-300, AI Transformation Leader, Oracle Fusion Cloud: ERP Process Essentials"></picture></p>
-
----
-
 ## 🛠️ Tools & Tech Stack
 
 | Area | Tools |
@@ -38,6 +32,12 @@ I'm passionate about building future-ready organizations where People, Process, 
 | **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
 | **Knowledge Management** | Confluence · SharePoint · Notion · Microsoft OneNote · Microsoft Loop · Google Workspace (Sheets, Slides, Docs) |
 | **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress |
+
+---
+
+## 🎓 Certifications
+
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/certs-phone.svg"><img src="assets/certs.svg" width="818" alt="Certifications: PMP, PMI-ACP, PMO-CP, PSPO, CSM, SAFe 6 Agilist, Change Management Practitioner, Lean Six Sigma Green Belt, PL-900, PL-300, AI Transformation Leader, Oracle Fusion Cloud: ERP Process Essentials"></picture></p>
 
 ---
 
