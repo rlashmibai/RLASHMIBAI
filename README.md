@@ -43,16 +43,16 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 🏆 Awards
 
-| Year | Award |
+| Year&nbsp;·&nbsp;Company | Award |
 | :-- | :-- |
-| **2025**<br>PwC | **PMO Impact Award**<br>For delivering high-impact strategic projects, driving process improvements, and elevating the internal CoE into a revenue-generating, trusted strategic delivery partner. |
-| **2024**<br>PwC | **Rising Maverick Award**<br>For leadership, innovative ideas and business development. |
-| **2023**<br>PwC | **Whitepaper recognition**<br>From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. |
-| **2022**<br>Careator | **Timesheet process adoption**<br>Adoption raised from 68% to 98% across 200 FTEs. |
-| **2017**<br>Cyient | **Most Valuable Team Award**<br>Digital Portfolio Dashboard delivered early. |
-| **2016**<br>Honeywell | **Bravo Bronze Award**<br>Mentored 3 MBAs into Analyst roles. |
-| **2015**<br>Honeywell | **Partner Award**<br>Prevented about $750K in cost overruns on the $2.5M Lufthansa Technik program. |
-| **2014**<br>Honeywell | **Team Excellence Award**<br>Collaboration across 100+ analysts in Aero-PMG. |
+| **2025**&nbsp;·&nbsp;PwC | **PMO Impact Award**<br>For delivering high-impact strategic projects, driving process improvements, and elevating the internal CoE into a revenue-generating, trusted strategic delivery partner. |
+| **2024**&nbsp;·&nbsp;PwC | **Rising Maverick Award**<br>For leadership, innovative ideas and business development. |
+| **2023**&nbsp;·&nbsp;PwC | **Whitepaper recognition**<br>From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. |
+| **2022**&nbsp;·&nbsp;Careator | **Timesheet process adoption**<br>Adoption raised from 68% to 98% across 200 FTEs. |
+| **2017**&nbsp;·&nbsp;Cyient | **Most Valuable Team Award**<br>Digital Portfolio Dashboard delivered early. |
+| **2016**&nbsp;·&nbsp;Honeywell | **Bravo Bronze Award**<br>Mentored 3 MBAs into Analyst roles. |
+| **2015**&nbsp;·&nbsp;Honeywell | **Partner Award**<br>Prevented about $750K in cost overruns on the $2.5M Lufthansa Technik program. |
+| **2014**&nbsp;·&nbsp;Honeywell | **Team Excellence Award**<br>Collaboration across 100+ analysts in Aero-PMG. |
 
 ---
 
