@@ -4,14 +4,12 @@
 
 *Your reliable delivery partner*
 
-<img src="assets/pillar-1.svg" width="48%" alt="PMO Set-up &amp; Scaling">
-<img src="assets/pillar-2.svg" width="48%" alt="GenAI Product Management">
-
-<img src="assets/pillar-3.svg" width="48%" alt="PMO Automation Assets">
-<img src="assets/pillar-4.svg" width="48%" alt="Delivery Partner">
-
-<img src="assets/pillar-5.svg" width="48%" alt="Change &amp; Adoption">
-<img src="assets/pillar-6.svg" width="48%" alt="People Leadership">
+<img src="assets/pillar-1.svg" width="250" alt="PMO Set-up &amp; Scaling">
+<img src="assets/pillar-2.svg" width="250" alt="GenAI Product Management">
+<img src="assets/pillar-3.svg" width="250" alt="PMO Automation Assets">
+<img src="assets/pillar-4.svg" width="250" alt="Delivery Partner">
+<img src="assets/pillar-5.svg" width="250" alt="Change &amp; Adoption">
+<img src="assets/pillar-6.svg" width="250" alt="People Leadership">
 
 </div>
 
