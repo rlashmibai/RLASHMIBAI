@@ -2,7 +2,7 @@
 
 # Hi, I'm Lashmi Bai Ravindrapandian 👋
 
-*Your reliable delivery partner*
+### *Your reliable delivery partner*
 
 <p align="center"><picture><source media="(max-width: 800px)" srcset="assets/pillars-phone.svg"><img src="assets/pillars.svg" width="762" alt="Six pillars: PMO Set-up &amp; Scaling, GenAI Product Management, PMO Automation Assets, Delivery Partner, Change &amp; Adoption, People Leadership"></picture></p>
 
