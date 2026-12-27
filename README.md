@@ -18,6 +18,15 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
+## 📈 Impact at a Glance
+
+<table>
+<tr><td align="center" width="25%"><h3>14+</h3>years in Strategic PMO, Digital Transformation &amp; Process Excellence</td><td align="center" width="25%"><h3>$6M</h3>in PMO services contracts I helped secure</td><td align="center" width="25%"><h3>80%</h3>less manual effort through PMO automation</td><td align="center" width="25%"><h3>4</h3>GCC organisations where I built or scaled PMOs</td></tr>
+<tr><td align="center" width="25%"><h3>85%</h3>adoption in 3 months</td><td align="center" width="25%"><h3>12 → 50+</h3>PMO Centre of Excellence growth</td><td align="center" width="25%"><h3>30%</h3>increased SLA performance</td><td align="center" width="25%"><h3>$750K</h3>in cost overruns prevented</td></tr>
+</table>
+
+---
+
 ## 🎓 Certifications
 
 ![PMP](https://img.shields.io/badge/PMP-0b7a7c?style=flat-square)
