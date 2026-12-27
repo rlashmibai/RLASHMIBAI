@@ -249,7 +249,7 @@ A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school
 
 ---
 
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/agents-banner-phone.svg"><img src="assets/agents-banner.svg" width="820" alt="Building AI Agents in Stealth Mode – plug-and-play across ChatGPT, Claude and more"></picture></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/agents-banner-phone.svg"><img src="assets/agents-banner.svg" width="820" alt="Coming Soon: AI Agents – plug-and-play across ChatGPT, Claude and more"></picture></p>
 
 ## 🤝 Let’s Connect
 
