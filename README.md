@@ -24,7 +24,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 🎓 Certifications
 
-<p align="center"><img src="assets/cert-1.svg" width="100" alt="PMP"> <img src="assets/cert-2.svg" width="100" alt="PMI-ACP"> <img src="assets/cert-3.svg" width="100" alt="PMO-CP"> <img src="assets/cert-4.svg" width="100" alt="PSPO"> <img src="assets/cert-5.svg" width="100" alt="CSM"> <img src="assets/cert-6.svg" width="100" alt="SAFe 6 Agilist"> <img src="assets/cert-7.svg" width="100" alt="PL-900"> <img src="assets/cert-8.svg" width="100" alt="PL-300"></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/certs-phone.svg"><img src="assets/certs.svg" width="818" alt="Certifications: PMP, PMI-ACP, PMO-CP, PSPO, CSM, SAFe 6 Agilist, Change Management Practitioner, Lean Six Sigma Green Belt, PL-900, PL-300, AI Transformation Leader, Oracle Fusion Cloud: ERP Process Essentials"></picture></p>
 
 ---
 
