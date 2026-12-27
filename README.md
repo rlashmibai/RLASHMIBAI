@@ -1,4 +1,14 @@
+<div align="center">
+
 # Hi, I'm Lashmi Bai Ravindrapandian 👋
+
+*Your reliable delivery partner*
+
+[![One-page resume](https://img.shields.io/badge/View-My%20Resume-cf2222?style=for-the-badge)](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/)
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/lashmibairavindrapandian)
+[![PMO Blog](https://img.shields.io/badge/Read-My%20PMO%20Blog-0d2238?style=for-the-badge)](https://lrvirtualclassroom.co.in/)
+
+</div>
 
 ## 👤 About Me
 
@@ -8,15 +18,37 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-## 📄 My One-Page Resume
+## 🎓 Certifications
 
-My experience, certifications, key projects and awards on a single page.
-
-👉 [**View my one-page resume**](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/)
+![PMP](https://img.shields.io/badge/PMP-0b7a7c?style=flat-square)
+![PMI-ACP](https://img.shields.io/badge/PMI--ACP-0b7a7c?style=flat-square)
+![PMO-CP](https://img.shields.io/badge/PMO--CP-0b7a7c?style=flat-square)
+![PSPO](https://img.shields.io/badge/PSPO-0b7a7c?style=flat-square)
+![CSM](https://img.shields.io/badge/CSM-0b7a7c?style=flat-square)
+![SAFe 6 Agilist](https://img.shields.io/badge/SAFe%206%20Agilist-0b7a7c?style=flat-square)
+![PL-900](https://img.shields.io/badge/PL--900-0b7a7c?style=flat-square)
+![PL-300](https://img.shields.io/badge/PL--300-0b7a7c?style=flat-square)
 
 ---
 
-## 💻 My Projects – Built with Claude Code
+## 🛠️ Tools & Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Product & Portfolio Management** | Jira · Smartsheet · MS Project · Clarity PPM · SAP PS · Aha Portal |
+| **AI & Agents** | ChatGPT · Google Gemini & AI Studio · Microsoft 365 Copilot · Atlassian Rovo · Microsoft Copilot Studio |
+| **Workflow & Process Design** | Microsoft Power Automate · Microsoft Power Pages · Miro Board · MS Visio |
+| **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
+| **Knowledge Management** | Confluence · SharePoint · Notion · Microsoft OneNote · Microsoft Loop · Google Workspace (Sheets, Slides, Docs) |
+| **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress |
+
+---
+
+**5 projects:** 3 of mine and 2 by my son
+
+---
+
+## 💻 My Projects (3) – Built with Claude Code
 
 ### 📘 LR PL-900 Practice Test
 
@@ -24,11 +56,16 @@ My experience, certifications, key projects and awards on a single page.
 
 👉 [**Open the PL-900 Practice Test**](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)
 
+---
+
 ### 📊 LR PL-300 Practice Test
 
 600 free practice questions for the Microsoft PL-300 (Power BI Data Analyst) exam, aligned to the April 20, 2026 study guide.
 
 👉 [**Open the PL-300 Practice Test**](https://rlashmibai.github.io/LR-PL-300-Practice-Test/)
+
+<details>
+<summary><b>Features and how it was built</b> (click to open)</summary>
 
 #### Key Features – Both Practice Tests
 
@@ -83,11 +120,18 @@ My experience, certifications, key projects and awards on a single page.
 | **Deployment** | Publishing the practice test application through GitHub Pages. |
 
 
+</details>
+
+---
+
 ### 🧮 Abacus Test Portal
 
 A free abacus practice portal designed to help children improve their mental arithmetic speed and accuracy through regular practice.
 
 👉 [**Open the Abacus Test Portal**](https://abacus-test-portal-lr.netlify.app/)
+
+<details>
+<summary><b>Features and how it was built</b> (click to open)</summary>
 
 #### Key Features
 
@@ -114,15 +158,20 @@ A free abacus practice portal designed to help children improve their mental ari
 | **Quality Assurance** | 26 automated tests, linting, type checks and mathematical validation |
 | **Privacy & Security** | Password hashing, signed cookies, security headers, privacy and cookie policies, disclaimer and self-service account deletion |
 
+</details>
+
 ---
 
-## 🚀 My Son's Projects – Built with Google AI Studio
+## 🚀 My Son's Projects (2) – Built with Google AI Studio
 
 ### 🍼 Tricky Toddlers
 
 An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – October 2026).
 
 👉 [**Open Tricky Toddlers**](https://trickytoddlers.vercel.app/)
+
+<details>
+<summary><b>Features and how it was built</b> (click to open)</summary>
 
 #### 15 Integrated Tools
 
@@ -149,6 +198,8 @@ An all-in-one AI-powered toddler parenting app, built using Google AI Studio as 
 | **Cloud Services** | Google Cloud Run |
 | **Deployment** | Vercel |
 
+</details>
+
 ---
 
 ### 🧠 Interactive AI Quiz
@@ -156,6 +207,9 @@ An all-in-one AI-powered toddler parenting app, built using Google AI Studio as 
 A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school Educarnival to engage visitors and promote Tricky Toddlers through interactive learning.
 
 👉 [**Open the AI Quiz**](https://tinyurl.com/quickaiquiz)
+
+<details>
+<summary><b>Features and how it was built</b> (click to open)</summary>
 
 #### Key Features
 
@@ -181,8 +235,6 @@ A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school
 | **Development Environment** | Node.js, Bun |
 | **App Architecture** | Progressive Web App (PWA) |
 
+</details>
+
 ---
-
-## 🤝 Let's Connect
-
-[LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian) · [Website](https://lrvirtualclassroom.co.in/)
