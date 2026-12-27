@@ -58,7 +58,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-## 💻 My Projects – Built with Claude Code
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/my-title-phone.svg"><img src="assets/my-title.svg" width="640" alt="My Projects – Built with Claude Code"></picture></p>
 
 ### <img src="assets/num-1.svg" width="26" alt="1"> 📘 LR PL-900 Practice Test
 
