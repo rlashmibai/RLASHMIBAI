@@ -31,7 +31,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 | ⚙️ **Workflow & Process Design** | Microsoft Power Automate · Microsoft Power Pages · Miro Board · MS Visio |
 | 📊 **Data Analytics & Reporting** | Advanced Microsoft Excel · Power BI · MS PowerPoint · Google Analytics (GA4) · Google Search Console |
 | 📚 **Knowledge Management** | Confluence · SharePoint · Notion · Microsoft OneNote · Microsoft Loop · Google Workspace (Sheets, Slides, Docs) |
-| 💻 **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress |
+| 💻 **Development & Deployment** | Claude Code · GitHub & GitHub Pages · Vercel · Netlify · Firebase · WordPress · Hostinger |
 
 ---
 
