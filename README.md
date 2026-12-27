@@ -2,7 +2,7 @@
 
 ## 👤 About Me
 
-Strategic PMO and Digital Transformation Leader with 14+ years of experience helping organizations deliver large transformation programs. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
+Strategic PMO and Digital Transformation Manager with 14+ years of experience helping organizations deliver large transformation programs. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
 
 I'm passionate about building future-ready organizations where People, Process, Technology, and AI work together to accelerate innovation and transformation.
 
