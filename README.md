@@ -8,6 +8,14 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
+## 📄 My One-Page Resume
+
+My experience, certifications, key projects and awards on a single page.
+
+👉 [**View my one-page resume**](https://rlashmibai.github.io/Lashmi-Bai-Ravindrapandian-Resume/)
+
+---
+
 ## 💻 My Projects – Built with Claude Code
 
 ### 📘 LR PL-900 Practice Test
