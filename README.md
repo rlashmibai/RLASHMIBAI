@@ -23,23 +23,27 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 📈 Impact at a Glance
 
-<table>
-<tr><td align="center" width="25%"><h3>14+</h3>years in Strategic PMO, Digital Transformation &amp; Process Excellence</td><td align="center" width="25%"><h3>$6M</h3>in PMO services contracts I helped secure</td><td align="center" width="25%"><h3>80%</h3>less manual effort through PMO automation</td><td align="center" width="25%"><h3>4</h3>GCC organisations where I built or scaled PMOs</td></tr>
-<tr><td align="center" width="25%"><h3>85%</h3>adoption in 3 months</td><td align="center" width="25%"><h3>12 → 50+</h3>PMO Centre of Excellence growth</td><td align="center" width="25%"><h3>30%</h3>increased SLA performance</td><td align="center" width="25%"><h3>$750K</h3>in cost overruns prevented</td></tr>
-</table>
+<img src="assets/impact-1.svg" width="200" alt="14+ years in Strategic PMO, Digital Transformation &amp; Process Excellence">
+<img src="assets/impact-2.svg" width="200" alt="$6M in PMO services contracts I helped secure">
+<img src="assets/impact-3.svg" width="200" alt="80% less manual effort through PMO automation">
+<img src="assets/impact-4.svg" width="200" alt="4 GCC organisations where I built or scaled PMOs">
+<img src="assets/impact-5.svg" width="200" alt="85% adoption in 3 months">
+<img src="assets/impact-6.svg" width="200" alt="12 → 50+ PMO Centre of Excellence growth">
+<img src="assets/impact-7.svg" width="200" alt="30% increased SLA performance">
+<img src="assets/impact-8.svg" width="200" alt="$750K in cost overruns prevented">
 
 ---
 
 ## 🎓 Certifications
 
-![PMP](https://img.shields.io/badge/PMP-0b7a7c?style=flat-square)
-![PMI-ACP](https://img.shields.io/badge/PMI--ACP-0b7a7c?style=flat-square)
-![PMO-CP](https://img.shields.io/badge/PMO--CP-0b7a7c?style=flat-square)
-![PSPO](https://img.shields.io/badge/PSPO-0b7a7c?style=flat-square)
-![CSM](https://img.shields.io/badge/CSM-0b7a7c?style=flat-square)
-![SAFe 6 Agilist](https://img.shields.io/badge/SAFe%206%20Agilist-0b7a7c?style=flat-square)
-![PL-900](https://img.shields.io/badge/PL--900-0b7a7c?style=flat-square)
-![PL-300](https://img.shields.io/badge/PL--300-0b7a7c?style=flat-square)
+<img src="assets/cert-1.svg" width="100" alt="PMP">
+<img src="assets/cert-2.svg" width="100" alt="PMI-ACP">
+<img src="assets/cert-3.svg" width="100" alt="PMO-CP">
+<img src="assets/cert-4.svg" width="100" alt="PSPO">
+<img src="assets/cert-5.svg" width="100" alt="CSM">
+<img src="assets/cert-6.svg" width="100" alt="SAFe 6 Agilist">
+<img src="assets/cert-7.svg" width="100" alt="PL-900">
+<img src="assets/cert-8.svg" width="100" alt="PL-300">
 
 ---
 
@@ -56,13 +60,13 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-**5 projects:** 3 of mine and 2 by my son
+**5 projects:** 3 full-time and 2 part-time with my son
 
 ---
 
-## 💻 My Projects (3) – Built with Claude Code
+## 💻 My Projects – Built with Claude Code
 
-### 📘 LR PL-900 Practice Test
+### <img src="assets/num-1.svg" width="26" alt="1"> 📘 LR PL-900 Practice Test
 
 600 free practice questions for the Microsoft PL-900 (Power Platform Fundamentals) exam, aligned to the July 24, 2026 study guide.
 
@@ -70,7 +74,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-### 📊 LR PL-300 Practice Test
+### <img src="assets/num-2.svg" width="26" alt="2"> 📊 LR PL-300 Practice Test
 
 600 free practice questions for the Microsoft PL-300 (Power BI Data Analyst) exam, aligned to the April 20, 2026 study guide.
 
@@ -136,7 +140,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ---
 
-### 🧮 Abacus Test Portal
+### <img src="assets/num-3.svg" width="26" alt="3"> 🧮 Abacus Test Portal
 
 A free abacus practice portal designed to help children improve their mental arithmetic speed and accuracy through regular practice.
 
@@ -174,9 +178,9 @@ A free abacus practice portal designed to help children improve their mental ari
 
 ---
 
-## 🚀 My Son's Projects (2) – Built with Google AI Studio
+## 🚀 My Son's Projects – Built with Google AI Studio
 
-### 🍼 Tricky Toddlers
+### <img src="assets/num-4.svg" width="26" alt="4"> 🍼 Tricky Toddlers
 
 An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – October 2026).
 
@@ -214,7 +218,7 @@ An all-in-one AI-powered toddler parenting app, built using Google AI Studio as 
 
 ---
 
-### 🧠 Interactive AI Quiz
+### <img src="assets/num-5.svg" width="26" alt="5"> 🧠 Interactive AI Quiz
 
 A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school Educarnival to engage visitors and promote Tricky Toddlers through interactive learning.
 
