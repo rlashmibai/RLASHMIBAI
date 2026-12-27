@@ -249,6 +249,8 @@ A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school
 
 ---
 
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/agents-banner-phone.svg"><img src="assets/agents-banner.svg" width="820" alt="More AI Agents in Stealth Mode – plug-and-play across ChatGPT, Claude and more"></picture></p>
+
 ## 🤝 Let’s Connect
 
 [LinkedIn](https://www.linkedin.com/in/lashmibairavindrapandian)
