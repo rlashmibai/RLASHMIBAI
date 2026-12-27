@@ -43,16 +43,14 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 🏆 Awards
 
-| Year&nbsp;·&nbsp;Company | Award |
-| :-- | :-- |
-| **2025**&nbsp;·&nbsp;PwC | **PMO Impact Award**<br>For delivering high-impact strategic projects, driving process improvements, and elevating the internal CoE into a revenue-generating, trusted strategic delivery partner. |
-| **2024**&nbsp;·&nbsp;PwC | **Rising Maverick Award**<br>For leadership, innovative ideas and business development. |
-| **2023**&nbsp;·&nbsp;PwC | **Whitepaper recognition**<br>From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. |
-| **2022**&nbsp;·&nbsp;Careator | **Timesheet process adoption**<br>Adoption raised from 68% to 98% across 200 FTEs. |
-| **2017**&nbsp;·&nbsp;Cyient | **Most Valuable Team Award**<br>Digital Portfolio Dashboard delivered early. |
-| **2016**&nbsp;·&nbsp;Honeywell | **Bravo Bronze Award**<br>Mentored 3 MBAs into Analyst roles. |
-| **2015**&nbsp;·&nbsp;Honeywell | **Partner Award**<br>Prevented about $750K in cost overruns on the $2.5M Lufthansa Technik program. |
-| **2014**&nbsp;·&nbsp;Honeywell | **Team Excellence Award**<br>Collaboration across 100+ analysts in Aero-PMG. |
+- PwC: PMO Impact Award (2025) - For delivering high-impact strategic projects, driving process improvements, and elevating the internal COE into a revenue-generating, trusted strategic delivery partner.
+- PwC: Rising Maverick Award (2024) - For leadership, innovative ideas and business development.
+- PwC: Recognised for Whitepaper - From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically.
+- Careator: Led enterprise timesheet process adoption across 200 FTEs, increasing adoption from 68% to 98%.
+- Cyient: Most Valuable Team Award for Digital Portfolio Dashboard ahead of schedule saving 40 hours monthly.
+- Honeywell: Partner Award for preventing \~$750K in projected cost overruns in the Lufthansa Technik Program.
+- Honeywell: Bravo Bronze Award for mentoring 3 MBAs into Analyst roles, contributing to PMO hiring strategy.
+- Honeywell: Team Excellence Award for promoting collaboration initiatives within Aero-PMG of 100+ Analysts.
 
 ---
 
