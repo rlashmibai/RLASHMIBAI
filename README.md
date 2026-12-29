@@ -45,7 +45,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 - **PwC:** PMO Impact Award (2025) - For delivering high-impact strategic projects, driving process improvements, and elevating the internal CoE into a revenue-generating, trusted strategic delivery partner.
 - **PwC:** Rising Maverick Award (2024) - For leadership, innovative ideas and business development.
-- **PwC:** Whitepaper recognition (2023) - From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. Applies to PMO & PMO-as-a-service. [Glance at the contents](https://lashmibai.gumroad.com/l/whitepaper)
+- **PwC:** Whitepaper recognition (2023) - From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. Applies to PMO & PMO-as-a-service.
 - **Careator:** Timesheet process adoption (2022) - Adoption raised from 68% to 98% across 200 FTEs.
 - **Cyient:** Most Valuable Team Award (2017) - As Scrum Master and Product Owner, delivered the Digital Portfolio Dashboard early, saving 40 hours monthly.
 - **Honeywell:** Bravo Bronze Award (2016) - Mentored 3 MBAs into Analyst roles, contributing to PMO hiring strategy.
