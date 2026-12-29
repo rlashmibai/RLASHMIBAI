@@ -4,13 +4,13 @@
 
 ### *Your reliable delivery partner*
 
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/pillars-phone.svg"><img src="assets/pillars.svg" width="762" alt="Six pillars: PMO Set-up &amp; Scaling, GenAI Product Management, PMO Automation Assets, Delivery Partner, Change &amp; Adoption, People Leadership"></picture></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/pillars-phone.svg?v=2"><img src="assets/pillars.svg?v=2" width="762" alt="Six pillars: AI Product Management, Strategic PMO &amp; Governance, Program &amp; Portfolio Management, Digital Transformation &amp; Automation, Organisational Change Management, People Leadership"></picture></p>
 
 </div>
 
 ## 👤 About Me
 
-Strategic PMO and Digital Transformation Manager with 14+ years of experience helping organizations deliver large transformation programs. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
+PMO and Product Manager with over 14 years of experience in program delivery and transformation, taking GenAI products from discovery to launch. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
 
 I'm passionate about building future-ready organizations where People, Process, Technology, and AI work together to accelerate innovation and transformation.
 
@@ -18,7 +18,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 📈 Impact at a Glance
 
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/impact-phone.svg"><img src="assets/impact.svg" width="818" alt="Impact: 14+ years in Strategic PMO, Digital Transformation &amp; Process Excellence; $6M in PMO services contracts I helped secure; 80% less manual effort through PMO automation; 4 GCC organisations where I built or scaled PMOs; 85% adoption in 3 months; 12 → 50+ PMO Centre of Excellence growth; 30% increased SLA performance; $750K in cost overruns prevented"></picture></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/impact-phone.svg?v=2"><img src="assets/impact.svg?v=2" width="818" alt="Impact: 40% improvement in on-time delivery through multi-agent AI; $6M in PMO services contracts I helped secure; 80% less manual effort through PMO automation; 4 GCC organisations where I built or scaled PMOs; 85% adoption in 3 months; 12 → 50+ PMO Centre of Excellence growth in 3 months; 30% increased SLA performance; $750K in cost overruns prevented"></picture></p>
 
 ---
 
@@ -43,14 +43,14 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 🏆 Awards
 
-- **PwC:** PMO Impact Award (2025) - For delivering high-impact strategic projects, driving process improvements, and elevating the internal COE into a revenue-generating, trusted strategic delivery partner.
+- **PwC:** PMO Impact Award (2025) - For delivering high-impact strategic projects, driving process improvements, and elevating the internal CoE into a revenue-generating, trusted strategic delivery partner.
 - **PwC:** Rising Maverick Award (2024) - For leadership, innovative ideas and business development.
-- **PwC:** Recognised for Whitepaper - From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically.
-- **Careator:** Led enterprise timesheet process adoption across 200 FTEs, increasing adoption from 68% to 98%.
-- **Cyient:** Most Valuable Team Award for Digital Portfolio Dashboard ahead of schedule saving 40 hours monthly.
-- **Honeywell:** Partner Award for preventing \~$750K in projected cost overruns in the Lufthansa Technik Program.
-- **Honeywell:** Bravo Bronze Award for mentoring 3 MBAs into Analyst roles, contributing to PMO hiring strategy.
-- **Honeywell:** Team Excellence Award for promoting collaboration initiatives within Aero-PMG of 100+ Analysts.
+- **PwC:** Whitepaper recognition (2023) - From Turmoil to Triumph: Resolving 15 PMO Challenges Strategically. Applies to PMO & PMO-as-a-service. [Glance at the contents](https://lashmibai.gumroad.com/l/whitepaper)
+- **Careator:** Timesheet process adoption (2022) - Adoption raised from 68% to 98% across 200 FTEs.
+- **Cyient:** Most Valuable Team Award (2017) - As Scrum Master and Product Owner, delivered the Digital Portfolio Dashboard early, saving 40 hours monthly.
+- **Honeywell:** Bravo Bronze Award (2016) - Mentored 3 MBAs into Analyst roles, contributing to PMO hiring strategy.
+- **Honeywell:** Partner Award (2015) - Prevented about \$750K in cost overruns on the \$2.5M Lufthansa Technik program.
+- **Honeywell:** Team Excellence Award (2014) - For team collaboration initiatives across 100+ analysts in Aero-PMG.
 
 ---
 
