@@ -62,7 +62,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ### <img src="assets/num-1.svg" width="26" alt="1"> 📘 LR PL-900 Practice Test
 
-600 free practice questions for the Microsoft PL-900 (Power Platform Fundamentals) exam, aligned to the July 24, 2026 study guide.
+600 free practice questions for the Microsoft PL-900 (Power Platform Fundamentals) exam, aligned to the December 18, 2026 study guide.
 
 👉 [**Start the PL-900 Practice Test**](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)
 
