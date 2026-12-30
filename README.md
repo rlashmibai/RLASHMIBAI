@@ -64,7 +64,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 600 free practice questions for the Microsoft PL-900 (Power Platform Fundamentals) exam, aligned to the July 24, 2026 study guide.
 
-👉 [**Open the PL-900 Practice Test**](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)
+👉 [**Start the PL-900 Practice Test**](https://rlashmibai.github.io/LR-PL-900-Practice-Test/)
 
 ---
 
@@ -72,7 +72,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 600 free practice questions for the Microsoft PL-300 (Power BI Data Analyst) exam, aligned to the April 20, 2026 study guide.
 
-👉 [**Open the PL-300 Practice Test**](https://rlashmibai.github.io/LR-PL-300-Practice-Test/)
+👉 [**Take the PL-300 Practice Test**](https://rlashmibai.github.io/LR-PL-300-Practice-Test/)
 
 <details>
 <summary><b>Features and how it was built</b> (click to open)</summary>
@@ -138,7 +138,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 A free abacus practice portal designed to help children improve their mental arithmetic speed and accuracy through regular practice.
 
-👉 [**Open the Abacus Test Portal**](https://abacus-test-portal-lr.netlify.app/)
+👉 [**Practise on the Abacus Portal**](https://abacus-test-portal-lr.netlify.app/)
 
 <details>
 <summary><b>Features and how it was built</b> (click to open)</summary>
@@ -180,7 +180,7 @@ A free abacus practice portal designed to help children improve their mental ari
 
 An all-in-one AI-powered toddler parenting app, built using Google AI Studio as part of the iStartup Junior competition (April 2026 – October 2026).
 
-👉 [**Open Tricky Toddlers**](https://trickytoddlers.vercel.app/)
+👉 [**Explore Tricky Toddlers**](https://trickytoddlers.vercel.app/)
 
 <details>
 <summary><b>Features and how it was built</b> (click to open)</summary>
@@ -218,7 +218,7 @@ An all-in-one AI-powered toddler parenting app, built using Google AI Studio as 
 
 A gamified, 20-question AI awareness quiz built by my Grade 7 son for his school Educarnival to engage visitors and promote Tricky Toddlers through interactive learning.
 
-👉 [**Open the AI Quiz**](https://ai-quiz-sigma.vercel.app/)
+👉 [**Take the AI Quiz**](https://ai-quiz-sigma.vercel.app/)
 
 <details>
 <summary><b>Features and how it was built</b> (click to open)</summary>
