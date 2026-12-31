@@ -10,7 +10,7 @@
 
 ## 👤 About Me
 
-PMO and Product Manager with over 14 years of experience in program delivery and transformation, taking GenAI products from discovery to launch. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
+Strategic PMO & Product Manager with over 14 years of experience in program delivery and transformation, taking GenAI products from discovery to launch. I partner closely with business and technology leaders to drive delivery excellence, strengthen governance, lead product management initiatives, and simplify operations.
 
 I'm passionate about building future-ready organizations where People, Process, Technology, and AI work together to accelerate innovation and transformation.
 
