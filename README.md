@@ -18,7 +18,7 @@ I'm passionate about building future-ready organizations where People, Process, 
 
 ## 📈 Impact at a Glance
 
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/impact-phone.svg?v=2"><img src="assets/impact.svg?v=2" width="818" alt="Impact: 40% improvement in on-time delivery through multi-agent AI; $6M in PMO services contracts I helped secure; 80% less manual effort through PMO automation; 4 GCC organisations where I built or scaled PMOs; 85% adoption in 3 months; 12 → 50+ PMO Centre of Excellence growth in 3 months; 30% increased SLA performance; $750K in cost overruns prevented"></picture></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/impact-phone.svg?v=3"><img src="assets/impact.svg?v=3" width="818" alt="Impact: 40% improvement in on-time delivery through multi-agent AI; $6M in PMO services contracts I helped secure; 80% less manual effort through PMO automation; 4 GCC organisations where I built or scaled PMOs; 85% tool adoption in 3 months; 12 → 50+ PMO Centre of Excellence growth in 3 months; 30% increased SLA performance; $750K in cost overruns prevented on a $2.5M program"></picture></p>
 
 ---
 
