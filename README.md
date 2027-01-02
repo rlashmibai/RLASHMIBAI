@@ -4,7 +4,7 @@
 
 ### *Your reliable delivery partner*
 
-<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/pillars-phone.svg?v=2"><img src="assets/pillars.svg?v=2" width="762" alt="Six pillars: AI Product Management, Strategic PMO &amp; Governance, Program &amp; Portfolio Management, Digital Transformation &amp; Automation, Organisational Change Management, People Leadership"></picture></p>
+<p align="center"><picture><source media="(max-width: 800px)" srcset="assets/pillars-phone.svg?v=3"><img src="assets/pillars.svg?v=3" width="762" alt="Six pillars: AI Product Management, Strategic PMO &amp; Governance, Program Management, Process Excellence &amp; Automation, Change Management, People Leadership"></picture></p>
 
 </div>
 
